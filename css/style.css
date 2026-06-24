@@ -1,0 +1,241 @@
+/* all common css style start */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Inter", sans-serif;
+}
+ul,ol{
+    list-style-type: none;
+}
+h1,h2,h3,h4,h5,h6,p{
+    margin: 0;
+    padding: 0;
+    line-height: 0.8;
+}
+/* all common css style end */
+/* header part style start */
+#headerPart{
+    padding: 18px 0;
+}
+.container{
+    width: 1080px;
+    margin: 0 auto;
+}
+.headerFlex{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.menu ul{
+    display: flex;
+    gap: 22px;
+}
+.menu ul li:hover{
+    color: #36B864;
+    transition: 0.3s;
+}
+.headerButton button{
+    padding: 9px 24px;
+    font-size: 12px;
+    font-weight: 600;
+    border-radius: 5px;
+    border: none;
+    color: #111D15;
+    border: 1px solid rgb(165, 161, 161);
+}
+.headerButton button:hover{
+    background: #36B864;
+    color: #FFFFFF;
+}
+/* header part style end */
+
+/* banner part style start */
+#bannerPart{
+    background: url("/images/banner.png");
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    height: 750px;
+}
+.bannerText{
+    padding-top: 78px
+}
+.bannerText h4{
+    color: #111D15;
+    font-size: 15px;
+    line-height: 120%;
+    padding-top: 90px;
+}
+.bannerText h1{
+    color: #111D15;
+    font-size: 39px;
+    font-weight: 700;
+    line-height: 115%;
+    width: 457px;
+    padding-top: 9px;
+    padding-bottom: 18px;
+}
+.bannerText p{
+    color: #666666;
+    font-size:13.5px ;
+    line-height: 22.5px;
+    width: 407px;
+    padding-bottom: 30px;
+}
+.bannerText button{
+    color: #111D15;
+    font-size: 12px;
+    font-weight: 600;
+    border-radius: 4.5px;
+    padding-left: 0;
+    border: 1px solid rgb(165, 161, 161);
+}
+.bannerText button:hover{
+    background: #36B864;
+    color: #FFFFFF;
+}
+/* banner part style end */
+/* card part style start */
+#cardPart{
+    
+}
+.cardHeadding{
+    display: flex;
+    justify-content: space-between;
+    padding-top: 113px;
+    padding-bottom: 30px;
+    width: 1100px;
+}
+.cardHeadding h2{
+    color: #111D15;
+    font-size: 33px;
+    font-weight: 600;
+    width: 402px;
+    line-height:120% ;
+}
+.cardHeaddingOne h3{
+    color: #111D15;
+    font-size: 15px;
+    font-weight: 600;
+    padding-bottom: 9px;
+}
+.cardHeaddingOne p{
+    color: #111D15;
+    font-size: 12px;
+    line-height: 150%;
+    width: 325px;
+    
+}
+.horizontalLine hr{
+    color: #83A790;
+}
+.cardFlex{
+    padding-top: 30px;
+    padding-bottom: 56.25px;
+    display: flex;
+    justify-content: space-between;
+}
+.card{
+    width: 25%;
+}
+.cardImage {
+   
+}
+.card h3{
+    font-size: 18px;
+    font-weight: 600;
+    line-height: 120%;
+    color: #111D15;
+    padding: 12px 0;
+}
+.card p{
+    font-size: 12px;
+    line-height: 150%;
+    color: #666666;
+    width: 277px;
+    padding-bottom: 18px;
+}
+.cardButton button{
+    padding: 9px 15px;
+    border-radius: 4.5px;
+    border: 1px solid #666666;
+    font-size: 12px;
+    color: #111D15;
+}
+.cardButton button:hover{
+    color: #FFFFFF;
+    background: #36B864;
+    transition: 0.3s;
+}
+/* card part style end */
+
+/* quote part style start */
+#quote{
+    width: 1080px;
+    margin: 0 auto;
+}
+.quoteFlex{
+    width: 1080px;
+    height: 429px;
+    padding: 0%;
+    margin: auto;
+    display: flex;
+}
+.quoteText{
+
+}
+.quoteText h6{
+    color: #111D15;
+    font-size: 12px;
+    line-height: 120%;
+    font-family: "Inter", sans-serif;
+    padding-top: 92.13px;
+}
+.quoteText h2{
+    width: 500px;
+    color: #111D15;
+    font-size: 33px;
+    font-weight: 600;
+    line-height: 120%;
+    font-family: "Inter", sans-serif;
+    padding-top: 18px;
+    padding-bottom: 24px;
+}
+.quoteText p{
+    width: 400px;
+    color: #666666;
+    font-size: 15px;
+    line-height: 22.5px;
+    line-height: 130%;
+    padding-bottom: 39px;
+}
+.quoteButton button{
+    color: #FFFFFF;
+    background: #36B864;
+    padding: 13px 27px;
+    border-radius: 4.5px;
+    border: none;
+    font-size: 14px;
+    font-weight: 600;
+}
+.quoteImage{
+    width: 359px;
+    display: flex;
+    position: relative;
+    padding-right: 625px;
+}
+.imageOne img{
+    position: absolute;
+    right: 0;
+    padding: 56.25px;
+}
+.imageTwo img{
+    padding-top: 56.25px;
+    position: absolute;
+    left: 32%;
+    bottom: 0;
+    padding-bottom: 55px;
+}
+
+/* quote part style end */
